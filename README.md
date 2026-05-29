@@ -215,7 +215,9 @@ The organization's mission, content, and editorial direction belong to Ernesto a
 
 - 🌐 **Website:** [tokiohub.com](https://tokiohub.com/)
 - 💬 **GitHub:** [@tokiopy](https://github.com/tokiopy)
+- 🐦 **X:** [@tokiobtc](https://x.com/tokiobtc)
 - 📧 **Email:** info@tokiohub.com
+- 📱 **WhatsApp:** [+1-809-852-4542](https://wa.me/18098524542)
 
 ---
 
