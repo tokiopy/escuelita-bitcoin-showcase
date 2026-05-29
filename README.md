@@ -213,7 +213,7 @@ The organization's mission, content, and editorial direction belong to Ernesto a
 
 ## Connect
 
-- 🌐 **Live site:** [escuelitabitcoin.com](https://escuelitabitcoin.com/)
+- 🌐 **Website:** [tokiohub.com](https://tokiohub.com/)
 - 💬 **GitHub:** [@tokiopy](https://github.com/tokiopy)
 - 📧 **Email:** info@tokiohub.com
 
